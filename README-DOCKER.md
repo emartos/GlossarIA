@@ -1,7 +1,7 @@
 # Docker Setup for Glossaria
 
 ## Overview
-This project includes Docker support to solve Node.js version compatibility issues. The Docker setup uses Node.js 18.20.8, which is compatible with all project dependencies including Astro.
+This project includes Docker support to solve Node.js version compatibility issues. The Docker setup uses Node.js 22. For local development, run `nvm use` to select Node.js 22 using the project's `.nvmrc`.
 
 ## Prerequisites
 - Docker installed and running
@@ -51,7 +51,7 @@ make docker-build-prod
 ## Docker Files
 
 ### Dockerfile
-- Based on `node:18.20.8-alpine`
+- Based on `node:22-alpine`
 - Includes make utility
 - Pre-installs all dependencies
 - Exposes port 4321 for development
@@ -62,7 +62,7 @@ make docker-build-prod
 
 ## Advantages of Docker Setup
 
-1. **Version Consistency**: Uses Node.js 18.20.8 regardless of host system version
+1. **Version Consistency**: Uses Node.js 22 regardless of host system version
 2. **Isolated Environment**: Dependencies are contained within the Docker image
 3. **Easy Setup**: Single command to build and run
 4. **Cross-Platform**: Works on any system with Docker support
