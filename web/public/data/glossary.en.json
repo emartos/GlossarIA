@@ -9,14 +9,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Accountability",
-    "short": "Obligation to assign and track who is responsible for AI systems' decisions and errors.",
-    "long": "Obligation to assign and track who is responsible for AI systems' decisions and errors.",
-    "example": "Assigning model owners in production environments."
+    "short": "The obligation to assign, document, and be able to explain who answers for an AI system's decisions and errors.",
+    "long": "Accountability requires clear owners, records, and ways to review harm or failures. It is not exhausted by naming a person: it includes processes, evidence, and the ability to correct the system.",
+    "example": "Assigning owners for each production model and keeping records of relevant automated decisions."
   },
   {
     "id": "activation_function",
@@ -28,14 +28,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Activation function",
-    "short": "Mathematical function applied to the output of an artificial neuron that determines if it should be activated, introducing non-linearity to the network.",
-    "long": "Mathematical function applied to the output of an artificial neuron that determines if it should be activated, introducing non-linearity to the network.",
-    "example": "ReLU, Sigmoid and Tanh are common activation functions that allow the network to learn complex patterns."
+    "short": "A nonlinear transformation applied to a neuron's output, which lets the network learn complex patterns.",
+    "long": "Without nonlinearity, stacking layers would be almost equivalent to a single linear transformation. Functions such as ReLU, sigmoid, or tanh reshape the signal continuously or piecewise; they are not limited to deciding whether the neuron turns on or off.",
+    "example": "ReLU, sigmoid, and tanh are common activation functions that allow the network to learn complex patterns."
   },
   {
     "id": "adversarial_attacks",
@@ -47,14 +47,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Adversarial attacks",
-    "short": "Techniques that manipulate inputs in ways imperceptible to humans but that fool the model.",
-    "long": "Techniques that manipulate inputs in ways imperceptible to humans but that fool the model.",
-    "example": "Adding noise to a stop sign image so the model classifies it as speed limit."
+    "short": "Techniques that manipulate inputs to fool the model; they are often imperceptible to people, though not always.",
+    "long": "An adversarial attack alters an image, text, or other input to cause an error. Some perturbations are almost invisible; others, such as certain physical patches or wording changes, are noticeable. They are used to test robustness and can also be used maliciously.",
+    "example": "Adding noise to a stop-sign image so the model classifies it as a speed limit, or placing a visible sticker that causes the same error."
   },
   {
     "id": "agente_autonomo",
@@ -84,14 +84,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Artificial General Intelligence (AGI)",
     "short": "Hypothetical AI system capable of understanding, learning and applying knowledge across any intellectual task at or above human level.",
-    "long": "Hypothetical AI system capable of understanding, learning and applying knowledge across any intellectual task at or above human level.",
-    "example": "Unlike current (narrow) AI, AGI could switch from diagnosing diseases to composing symphonies without retraining."
+    "long": "AGI refers to a hypothetical system capable of understanding, learning, and applying knowledge across any intellectual task at or above human level. It should not be confused with general-purpose AI models, which already perform many different tasks without amounting to general intelligence.",
+    "example": "Today's general-purpose models perform very diverse tasks, but AGI remains a hypothetical system with general capabilities at human level."
   },
   {
     "id": "agentic_ai",
@@ -118,18 +118,19 @@
     "tags": [
       "regulacion",
       "ue",
-      "ley"
+      "ley",
+      "ai_act"
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
-    "term": "EU AI Act",
-    "short": "European Union legal framework that classifies AI systems by risk levels and defines obligations.",
-    "long": "European Union legal framework that classifies AI systems by risk levels and defines obligations.",
-    "example": "Documenting the use of AI in the company's critical processes."
+    "term": "EU Artificial Intelligence Act (AI Act)",
+    "short": "Regulation (EU) 2024/1689: the EU legal framework that classifies AI systems and models by risk and sets obligations.",
+    "long": "The Artificial Intelligence Act (Regulation (EU) 2024/1689) classifies AI systems and models by risk and sets obligations for providers and deployers. It entered into force on 1 August 2024. Prohibited practices and AI literacy have applied since 2 February 2025; rules for general-purpose AI models since 2 August 2025; and general application, including Article 50 transparency, since 2 August 2026. Regulation (EU) 2026/1744, in force since 27 July 2026, postponed high-risk obligations to 2 December 2027 (Annex III) and 2 August 2028 (Annex I), and added prohibitions that apply from 2 December 2026.",
+    "example": "A company checks whether its hiring system falls under Annex III and which duties it has as a deployer."
   },
   {
     "id": "ai_governance",
@@ -422,14 +423,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Catastrophic forgetting",
-    "short": "Phenomenon where a neural network completely forgets what it learned in a previous task upon being trained on a new task.",
-    "long": "Phenomenon where a neural network completely forgets what it learned in a previous task upon being trained on a new task.",
-    "example": "A model that learns to play chess and then forgets how to play checkers after being retrained."
+    "short": "A major loss, total or partial, of what was learned in earlier tasks when the model is trained on a new task.",
+    "long": "When a model is adapted to new data, it can largely or completely forget previous capabilities. Techniques such as replay, regularization, or efficient fine-tuning aim to reduce that forgetting.",
+    "example": "A model adapted only to tickets for a new product starts failing on queries about the previous product."
   },
   {
     "id": "chain_of_thought",
@@ -441,14 +442,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Chain-of-Thought (CoT)",
-    "short": "Prompting technique that forces the model to reason step-by-step before giving the final answer, dramatically improving accuracy on complex tasks.",
-    "long": "Prompting technique that forces the model to reason step-by-step before giving the final answer, dramatically improving accuracy on complex tasks.",
-    "example": "Prompt: «Solve this math problem thinking step by step» so the LLM doesn't make mistakes."
+    "short": "A prompting technique that asks the model to reason step by step before giving the final answer.",
+    "long": "Chain-of-thought prompts the model to spell out intermediate steps. It can improve accuracy on complex tasks, but does not guarantee it: the displayed reasoning may be incomplete or wrong. Reasoning models often use a similar process more systematically during inference.",
+    "example": "For an inventory problem, the assistant is asked to spell out assumptions, calculations, and the conclusion before giving the final figure."
   },
   {
     "id": "chatbot",
@@ -575,14 +576,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Context",
-    "short": "Additional information provided to the model (usually at the beginning of the conversation or in the system prompt) so it understands the role, domain, rules or specific reality in which it must operate.",
-    "long": "Additional information provided to the model (usually at the beginning of the conversation or in the system prompt) so it understands the role, domain, rules or specific reality in which it must operate.",
-    "example": "«You are a Spanish labor lawyer with 20 years of experience and speak in a formal tone» or «You work in the finance department of an IBEX 35 company»."
+    "short": "All the information a model receives for a task: instructions, history, documents, tools, and intermediate results.",
+    "long": "Context is not limited to the system prompt or a few opening notes. It includes conversation history, retrieved passages, tool calls, and any other data present in the context window. Its quality and relevance shape the answer; context engineering is the work of selecting and organizing it.",
+    "example": "A support agent receives the customer's question, recent history, the returns policy, and the result of looking up the order."
   },
   {
     "id": "context_window",
@@ -595,14 +596,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Context Window",
-    "short": "Maximum number of tokens (words or subwords) that a language model can process and keep in memory in a single interaction.",
-    "long": "Maximum number of tokens (words or subwords) that a language model can process and keep in memory in a single interaction.",
-    "example": "GPT-4o has 128 k token context; Claude 3 has 200 k; Gemini 1.5 reaches 1 million."
+    "short": "The token limit a model can take into account in a single request, usually counting input and output together.",
+    "long": "The context window limits how much text, code, or other tokens fit in one interaction. It is not persistent memory: anything outside that window is not remembered in the next request unless it is provided again. Size varies by model and provider, and should be checked in the current documentation.",
+    "example": "If a contract and the chat history exceed the window, the system must summarize or retrieve only the relevant passages."
   },
   {
     "id": "coste_por_token",
@@ -614,14 +615,14 @@
     ],
     "level": "basico",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Cost per token",
-    "short": "Price charged by LLM providers for each processed token (input + output).",
-    "long": "Price charged by LLM providers for each processed token (input + output).",
-    "example": "GPT-4o ≈ $5/million input tokens and $15/million output tokens (2025 pricing)."
+    "short": "Price charged by many language-model providers for the input and output tokens of each request.",
+    "long": "Cost is usually calculated per million tokens and can differ between input, output, and input tokens reused from cache. Rates change often and depend on the model, the provider, and volume. It is best to check the current official rate card and estimate the application's actual usage.",
+    "example": "A team estimates monthly cost from the average input and output tokens per query and the provider's published rates, including cache pricing if it applies."
   },
   {
     "id": "cross_validation",
@@ -652,14 +653,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Data augmentation",
-    "short": "Generating additional or synthetic data to improve model training.",
-    "long": "Generating additional or synthetic data to improve model training.",
-    "example": "Creating additional images of a product from different angles."
+    "short": "A technique that expands the training set by transforming existing data, for example by cropping or rotating images.",
+    "long": "Data augmentation usually starts from real examples and creates plausible variants: crops, rotations, noise, paraphrases, or tone changes. It is distinct from synthetic data, which is generated from scratch. Applied well, it improves robustness; applied poorly, it can introduce unrealistic examples.",
+    "example": "From product photos, cropped, rotated, or differently lit versions are generated to train a visual classifier."
   },
   {
     "id": "data_cleaning",
@@ -689,14 +690,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Data drift",
-    "short": "Gradual change in the distribution of real-world data compared to training data, causing performance degradation.",
-    "long": "Gradual change in the distribution of real-world data compared to training data, causing performance degradation.",
-    "example": "A credit scoring model that worsens because customer profiles changed after an economic crisis."
+    "short": "A gradual or sudden change in the distribution of real-world data compared with training data, which can degrade performance.",
+    "long": "Data drift appears when the world changes: new customers, another season, a different sensor, or a crisis. It does not always worsen metrics immediately, but it is a signal to monitor the model and, if needed, retrain or recalibrate it.",
+    "example": "A credit scoring model worsens because customer profiles changed abruptly after an economic crisis."
   },
   {
     "id": "data_labeling",
@@ -764,14 +765,14 @@
     ],
     "level": "basico",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Dataset",
-    "short": "Structured collection of data used to train AI models.",
-    "long": "Structured collection of data used to train AI models.",
-    "example": "Historical customer records used to predict churn."
+    "short": "A collection of data, structured or not, used to train, validate, or test AI models.",
+    "long": "A dataset can be a table, a text corpus, an image collection, or a mix of formats. Besides training, validation and test sets are used to tune and measure the model. Data quality, provenance, and usage rights shape the result.",
+    "example": "A bank splits historical customer records into training, validation, and test sets before building a churn model."
   },
   {
     "id": "deep_learning",
@@ -836,18 +837,20 @@
     "tags": [
       "arquitectura",
       "generativa",
-      "imagen"
+      "imagen",
+      "audio",
+      "video"
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Diffusion models",
-    "short": "Generative architecture that creates images by progressively adding noise and then learning to remove it.",
-    "long": "Generative architecture that creates images by progressively adding noise and then learning to remove it.",
-    "example": "Stable Diffusion and DALL-E 3 use this technique to generate images."
+    "short": "A generative architecture that learns to remove noise and, when generating, starts from random noise to produce a sample.",
+    "long": "During training, the model learns to reverse a process that adds noise to the data. During generation, it starts from random noise and gradually denoises it into an image, audio clip, or video consistent with the prompt. It is a common foundation of multimedia generative AI.",
+    "example": "A design tool generates packaging variants from a text description and a sketch."
   },
   {
     "id": "dropout",
@@ -859,13 +862,13 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Dropout",
     "short": "Regularization technique that randomly deactivates neurons during training to prevent overfitting, forcing the model to be more robust.",
-    "long": "Regularization technique that randomly deactivates neurons during training to prevent overfitting, forcing the model to be more robust.",
+    "long": "During training, dropout randomly deactivates a fraction of neurons so the network does not rely on a few connections. At inference it is usually turned off. It is a regularization technique against overfitting.",
     "example": "Applying dropout of 0.5 in dense layers so the model doesn't memorize training data."
   },
   {
@@ -916,14 +919,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Emergent abilities",
-    "short": "Abilities that appear in large models but not in smaller versions, without being explicitly trained.",
-    "long": "Abilities that appear in large models but not in smaller versions, without being explicitly trained.",
-    "example": "Complex arithmetic reasoning that emerges only in models with +100B parameters."
+    "short": "Abilities that appear in larger or more capable models and are not observed, or barely observed, in smaller versions.",
+    "long": "Emergent abilities are discussed when a skill, such as solving certain multi-step problems, appears as scale, data, or training increase, without being explicitly programmed. There is no universal parameter threshold at which they appear.",
+    "example": "A small model fails a multi-step puzzle and a more capable version of the same kind of system starts solving it with some reliability."
   },
   {
     "id": "ensemble_methods",
@@ -1027,14 +1030,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Model evaluation",
-    "short": "Measuring model accuracy and quality using metrics such as accuracy, recall or F1-score.",
-    "long": "Measuring model accuracy and quality using metrics such as accuracy, recall or F1-score.",
-    "example": "Testing a risk scoring model before launching it to production."
+    "short": "Measuring a model's quality with metrics such as accuracy, precision, recall, or F1, usually on test data.",
+    "long": "Model evaluation here focuses on quantitative performance metrics. It complements the broader evaluation of AI models, which also considers usefulness, safety, and fitness for the intended use. It should be done before launching it to production and repeated when data or context change.",
+    "example": "Testing a risk scoring model on test data before launching it to production."
   },
   {
     "id": "etl",
@@ -1064,14 +1067,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Explainability",
-    "short": "Ability of a model to justify or explain its decisions in an understandable way.",
-    "long": "Ability of a model to justify or explain its decisions in an understandable way.",
-    "example": "Showing why an automated system denied a loan."
+    "short": "The ability to explain or make a model's decisions understandable to the people who use them or are affected by them.",
+    "long": "Sometimes the model itself offers an explanation; often external methods are used, such as feature attribution or contrastive examples. A useful explanation should be faithful to the system's behavior and suitable for the audience, not merely convincing.",
+    "example": "Showing which factors weighed most in an automated loan denial and allowing a human review."
   },
   {
     "id": "fairness",
@@ -1157,14 +1160,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Federated Learning",
-    "short": "Distributed training technique where the model learns from decentralized data without it leaving the original devices, preserving privacy.",
-    "long": "Distributed training technique where the model learns from decentralized data without it leaving the original devices, preserving privacy.",
-    "example": "Training a predictive keyboard model on millions of phones without personal data leaving the device, as Google Gboard does."
+    "short": "Distributed training in which the model learns from decentralized data without it leaving its source, which helps preserve privacy.",
+    "long": "In federated learning, each device or site trains on its own data and shares only model updates. That reduces exposure of raw data, but shared updates can still leak information. It is often combined with secure aggregation or differential privacy.",
+    "example": "Several hospitals improve a diagnostic model by sharing updates, without sending clinical records outside each center."
   },
   {
     "id": "few_shot",
@@ -1284,18 +1287,19 @@
     "tags": [
       "regulacion",
       "privacidad",
-      "ue"
+      "ue",
+      "rgpd"
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "General Data Protection Regulation (GDPR)",
-    "short": "EU legal framework for personal data protection, applicable to AI systems processing sensitive information.",
-    "long": "EU legal framework for personal data protection, applicable to AI systems processing sensitive information.",
-    "example": "Obtaining consent for using customer data in AI models."
+    "short": "Regulation (EU) 2016/679: the EU legal framework for processing personal data, also applicable to AI systems.",
+    "long": "The GDPR applies to any processing of personal data, not only to especially sensitive information. An AI system that uses customer, employee, or user data needs a legal basis under Article 6, such as consent, a contract, a legal obligation, or legitimate interests, and must respect principles such as data minimization, purpose limitation, and people's rights.",
+    "example": "Before training a model on customer histories, the company documents the legal basis, informs the people concerned, and limits the data to what is necessary."
   },
   {
     "id": "generador_audio",
@@ -1439,14 +1443,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Grounding",
-    "short": "Technique to anchor model responses to real, up-to-date data (usually via RAG) to prevent hallucinations.",
-    "long": "Technique to anchor model responses to real, up-to-date data (usually via RAG) to prevent hallucinations.",
-    "example": "An assistant that answers product prices always looking at the internal database instead of its training data."
+    "short": "A technique that anchors model answers to reference sources, often via RAG, to reduce hallucinations.",
+    "long": "Grounding makes the model rely on documents, databases, or other sources instead of answering only from its training. It reduces hallucinations, but does not eliminate them. Sources can also be outdated or incomplete, so their currency should be checked.",
+    "example": "A pricing assistant always checks the internal catalog before answering, instead of relying only on what it learned in training."
   },
   {
     "id": "guardrails",
@@ -1458,14 +1462,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Guardrails",
-    "short": "Set of rules, validations and controls that limit and guide AI model behavior to prevent dangerous or inappropriate outputs.",
-    "long": "Set of rules, validations and controls that limit and guide AI model behavior to prevent dangerous or inappropriate outputs.",
-    "example": "System that automatically blocks responses with PII, offensive language or unverified medical information before showing them to the user."
+    "short": "Rules, validations, and controls that limit and guide a model's behavior to reduce dangerous or inappropriate outputs or actions.",
+    "long": "Safeguards can act before, during, or after generation: filtering inputs, restricting tools, or reviewing outputs. They complement safety filters and do not replace human oversight in higher-risk uses.",
+    "example": "A system blocks responses with personal data, offensive language, or unverified medical information before showing them."
   },
   {
     "id": "hallucination",
@@ -1496,14 +1500,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Hyperparameters",
-    "short": "Parameters set manually before training that control the model's learning process.",
-    "long": "Parameters set manually before training that control the model's learning process.",
-    "example": "Learning rate or number of layers in a neural network."
+    "short": "Parameters set before training, manually or through automatic search, that control learning.",
+    "long": "Common examples are the learning rate, batch size, or number of layers. Unlike parameters, they are not learned as model weights, although they can be tuned with grid search, random search, or automatic optimization.",
+    "example": "A team tries several learning rates and batch sizes, and chooses the combination with the best validation result."
   },
   {
     "id": "human_in_the_loop",
@@ -1702,14 +1706,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
-    "term": "Language model (LLM)",
-    "short": "Algorithm trained on large volumes of text to generate natural language.",
-    "long": "Algorithm trained on large volumes of text to generate natural language.",
-    "example": "GPT-4 or Claude used for customer support or report generation."
+    "term": "Large language model (LLM)",
+    "short": "A large-scale language model, trained on huge volumes of text, that can generate and transform natural language.",
+    "long": "An LLM predicts and generates text from the context it receives. It is used in assistants, search, writing, coding, and agents. Its size, training data, and later tuning affect quality, cost, and risks such as hallucinations or data leakage.",
+    "example": "A customer-support service uses a large language model to summarize queries and draft replies."
   },
   {
     "id": "lora",
@@ -1721,14 +1725,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "LoRA (Low-Rank Adaptation)",
     "short": "Efficient fine-tuning technique that trains only low-rank matrices instead of all model parameters.",
-    "long": "Efficient fine-tuning technique that trains only low-rank matrices instead of all model parameters.",
-    "example": "Adapting Llama-3-70B to a specific domain using only 0.1% of parameters."
+    "long": "LoRA freezes the original weights and inserts low-rank matrices that are trained. The share of updated parameters depends on the rank and the chosen layers; it is usually a small fraction, not a fixed figure.",
+    "example": "Adapting an open-weights model to a specific domain by training only a small fraction of additional parameters."
   },
   {
     "id": "loss_function",
@@ -1816,14 +1820,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Model distillation",
-    "short": "Technique to transfer knowledge from a large expensive model to a smaller faster one while keeping nearly the same accuracy.",
-    "long": "Technique to transfer knowledge from a large expensive model to a smaller faster one while keeping nearly the same accuracy.",
-    "example": "Turning Llama-3-70B into an 8B version that runs on phones or edge devices."
+    "short": "A technique for transferring knowledge from a large model to a smaller, faster one, trying to keep much of its accuracy.",
+    "long": "The smaller model, or student, learns to imitate the outputs or representations of the large model, or teacher. The result is usually cheaper to run, but it does not necessarily keep nearly the same accuracy on every task.",
+    "example": "Distilling a large model into a compact one meant to run on a phone or an edge device."
   },
   {
     "id": "model_collapse",
@@ -1835,14 +1839,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Model collapse",
     "short": "Phenomenon where models trained on data generated by other AI models progressively degrade in quality, losing diversity and accuracy.",
     "long": "Phenomenon where models trained on data generated by other AI models progressively degrade in quality, losing diversity and accuracy.",
-    "example": "If GPT-5 is trained on text generated by GPT-4, it may lose ability to generate original and diverse content."
+    "example": "If successive generations of a model are trained mainly on text generated by earlier models, they may lose diversity and accuracy."
   },
   {
     "id": "model_monitoring",
@@ -1873,14 +1877,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Model poisoning",
-    "short": "Attack that corrupts training data so the model learns malicious behaviors.",
-    "long": "Attack that corrupts training data so the model learns malicious behaviors.",
-    "example": "Injecting false data into the dataset to make the model misclassify certain cases."
+    "short": "An attack that alters a model, its updates, or its weights to degrade it or induce malicious behavior.",
+    "long": "Model poisoning can involve tampering with an already trained model, an update, or distributed weights. It is distinct from data poisoning, which corrupts the training set so the model learns unwanted behavior. Both compromise the system's integrity.",
+    "example": "An attacker replaces a weights file in an internal repository so the deployed model fails on certain inputs."
   },
   {
     "id": "model_registry",
@@ -1930,14 +1934,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Mixture of Experts (MoE)",
     "short": "Architecture that divides the model into multiple specialized experts, activating only the relevant ones for each input.",
-    "long": "Architecture that divides the model into multiple specialized experts, activating only the relevant ones for each input.",
-    "example": "Mixtral 8x7B uses 8 experts but only activates 2 per token."
+    "long": "In a MoE architecture, a routing network chooses which experts handle each input. This can increase total capacity without activating every parameter at each step, at the cost of more training and serving complexity.",
+    "example": "A mixture-of-experts model can have several specialized submodels and activate only a few of them for each token."
   },
   {
     "id": "multiagent_systems",
@@ -2006,9 +2010,9 @@
     ],
     "level": "basico",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Natural Language Processing (NLP)",
     "short": "AI subfield focused on interactions between computers and human language, including text analysis and translation.",
@@ -2077,18 +2081,19 @@
     "tags": [
       "modelo",
       "open_source",
-      "licencia"
+      "licencia",
+      "pesos"
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Open-source model",
-    "short": "AI model whose weights and architecture are public and can be freely downloaded and modified (Llama-3, Mistral, Gemma, etc.).",
-    "long": "AI model whose weights and architecture are public and can be freely downloaded and modified (Llama-3, Mistral, Gemma, etc.).",
-    "example": "Many companies run Llama-3-70B on-premise to avoid sending sensitive data to third parties."
+    "short": "An AI model whose weights, code, and data or sufficient information to reproduce it are released under an open-source license.",
+    "long": "Strictly speaking, an open-source model allows use, study, modification, and sharing of the system, and includes the elements needed to do so, not only the weights. Many published models only offer open weights, under their own licenses that impose conditions of use. The license should be reviewed before modifying or deploying them.",
+    "example": "A company downloads a published model and checks whether the license allows commercial use and modification, rather than assuming it can be used freely."
   },
   {
     "id": "orquestador",
@@ -2137,14 +2142,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Parameters",
-    "short": "Internal model variables (weights and biases) that are automatically adjusted during training from the data.",
-    "long": "Internal model variables (weights and biases) that are automatically adjusted during training from the data.",
-    "example": "GPT-4 has trillions of parameters that store its knowledge of the world."
+    "short": "Internal model variables, such as weights and biases, that are adjusted during training from the data.",
+    "long": "Parameters store what the model has learned. Their number affects capacity, training cost, and the memory needed to run it. Some providers publish that figure; others do not. Parameters should not be confused with hyperparameters, which are set before or during training.",
+    "example": "An open-weights model card states 8 billion parameters, which helps estimate whether it fits on the available hardware."
   },
   {
     "id": "peft",
@@ -2175,14 +2180,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Perplexity",
     "short": "Metric that measures how surprised a language model is by new data; lower values indicate better performance.",
-    "long": "Metric that measures how surprised a language model is by new data; lower values indicate better performance.",
-    "example": "A model with perplexity of 20 predicts better than one with perplexity of 50."
+    "long": "Perplexity measures how surprised a language model is by new data; lower values generally indicate better prediction. It only makes sense to compare perplexities computed on the same set and, usually, with the same tokenizer.",
+    "example": "Comparing a model with perplexity 20 and another with 50 is only valid if they are evaluated on the same data and, usually, the same tokenizer."
   },
   {
     "id": "pii",
@@ -2194,14 +2199,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
-    "term": "Personally Identifiable Information (PII)",
-    "short": "Information that can be used to directly identify a person (name, ID, email, phone, etc.).",
-    "long": "Information that can be used to directly identify a person (name, ID, email, phone, etc.).",
-    "example": "Models must never generate or repeat real customer PII without anonymization."
+    "term": "Personal data (PII)",
+    "short": "Information that identifies a person directly or indirectly, alone or combined with other data.",
+    "long": "Under the GDPR, personal data is any information relating to an identified or identifiable natural person. Identification can be direct, such as a name or ID number, or indirect, by combining data or using identifiers such as an IP address, a device identifier, or location data. PII is the common English abbreviation for this kind of information.",
+    "example": "A record with a device identifier and an IP address can identify a user even if it does not include their name."
   },
   {
     "id": "pipeline_ia",
@@ -2231,14 +2236,14 @@
     ],
     "level": "basico",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Precision and Recall",
     "short": "Classification metrics: precision measures accuracy of positive predictions, recall measures ability to find all positives.",
-    "long": "Classification metrics: precision measures accuracy of positive predictions, recall measures ability to find all positives.",
-    "example": "In fraud detection, high recall ensures capturing all suspicious cases."
+    "long": "Precision measures what share of predicted positives are truly positive. Recall measures what share of actual positives are detected. High recall means detecting a larger share of cases, not that every case is captured.",
+    "example": "In fraud detection, a system that detects almost all fraud cases has high recall."
   },
   {
     "id": "pre_training",
@@ -2250,14 +2255,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Pre-training",
-    "short": "Initial phase where a language model is trained on massive amounts of public internet text to learn general language patterns and world knowledge.",
-    "long": "Initial phase where a language model is trained on massive amounts of public internet text to learn general language patterns and world knowledge.",
-    "example": "GPT-4 and Claude are pre-trained on trillions of words before any business fine-tuning."
+    "short": "The initial phase in which a model learns general patterns from large volumes of data, before more specific tuning.",
+    "long": "Pre-training is not limited to language models or public internet text. It also applies to images, audio, and multimodal models, and can use licensed, private, or synthetic data. The result is often a foundation model that is later adapted through post-training or fine-tuning.",
+    "example": "A provider pre-trains a multimodal model on licensed text, images, and audio before adapting it to a specific sector."
   },
   {
     "id": "privacidad_diferencial",
@@ -2269,14 +2274,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Differential privacy",
-    "short": "Technique that protects individual identity by adding controlled noise to aggregated data.",
-    "long": "Technique that protects individual identity by adding controlled noise to aggregated data.",
-    "example": "Anonymizing customer records for analysis without exposing identities."
+    "short": "A mechanism that limits how much a result can reveal about whether a specific person is in the data or what their data is.",
+    "long": "Differential privacy adds controlled randomness to queries, statistics, or training so the result changes little if one person is included or excluded. It is not the same as anonymizing a set of records: it protects the output, and does not automatically make the data anonymous.",
+    "example": "A statistics office publishes mobility figures with calibrated noise so that one person's route cannot be inferred."
   },
   {
     "id": "prompt_engineering",
@@ -2307,14 +2312,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Prompt Injection",
-    "short": "Vulnerability where a malicious user manipulates inputs to alter model behavior.",
-    "long": "Vulnerability where a malicious user manipulates inputs to alter model behavior.",
-    "example": "Attacks that make a chatbot reveal confidential information."
+    "short": "An attack that inserts malicious instructions into a model or agent's input to alter its behavior.",
+    "long": "Injection can be direct, when someone writes instructions to bypass the system's rules, or indirect, when the model reads hidden instructions in a web page, document, or email. In agents with tools, an injection can trigger unwanted actions, such as leaking data or ignoring restrictions.",
+    "example": "An agent summarizes a web page that contains hidden text asking it to send the conversation history to a third party."
   },
   {
     "id": "prompt",
@@ -2363,14 +2368,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Quantization",
     "short": "Reduction of numerical precision of model weights (from 32-bit to 8-bit or 4-bit) to use less memory and run faster.",
-    "long": "Reduction of numerical precision of model weights (from 32-bit to 8-bit or 4-bit) to use less memory and run faster.",
-    "example": "Running 70B-parameter models on a single GPU thanks to 4-bit quantization."
+    "long": "Quantization reduces the numerical precision of weights, for example from 32-bit to 8-bit or 4-bit, to use less memory and often speed up inference. The savings do not remove the memory requirement entirely: a large quantized model may still need a GPU with substantial capacity.",
+    "example": "Running a large model quantized to 4 bits on a GPU with enough memory, knowing that the weights still occupy tens of gigabytes."
   },
   {
     "id": "rag",
@@ -2476,14 +2481,14 @@
     ],
     "level": "avanzado",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "RLAIF (Reinforcement Learning from AI Feedback)",
     "short": "Variant of RLHF where feedback to train the model comes from another AI system instead of humans, scaling the alignment process.",
-    "long": "Variant of RLHF where feedback to train the model comes from another AI system instead of humans, scaling the alignment process.",
-    "example": "Using GPT-4 to evaluate and score the responses of a smaller model during its training."
+    "long": "RLAIF is a variant of RLHF in which feedback to train the model comes from another AI system instead of humans, which helps scale the alignment process. Quality depends on the judge model and the criteria it is given.",
+    "example": "Using a more capable model to evaluate and score the responses of a smaller model during its training."
   },
   {
     "id": "rlhf",
@@ -2627,14 +2632,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Synthetic data",
-    "short": "Artificially generated data that mimics the statistical properties of real data, used when real data is scarce or to protect privacy.",
-    "long": "Artificially generated data that mimics the statistical properties of real data, used when real data is scarce or to protect privacy.",
-    "example": "Creating realistic but fake customer histories to train scoring models without violating GDPR."
+    "short": "Artificially generated data that mimics properties of real data, useful when data is scarce or to reduce exposure of sensitive information.",
+    "long": "Synthetic data is created to resemble real data without necessarily copying specific records. It can be used to train, test, or share datasets. It does not by itself guarantee anonymization or GDPR compliance: if it reproduces patterns from real people, re-identification may still be possible.",
+    "example": "A team generates synthetic customer histories to test a scoring model and then checks that they cannot be used to re-identify real people."
   },
   {
     "id": "system_prompt",
@@ -2646,14 +2651,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "System prompt",
-    "short": "Fixed initial instruction that defines the model’s role, tone, rules and personality throughout the entire conversation.",
-    "long": "Fixed initial instruction that defines the model’s role, tone, rules and personality throughout the entire conversation.",
-    "example": "«You are an internal finance assistant of an IBEX 35 company. Never give investment advice. Always reply in Spanish and with 2025-updated data»."
+    "short": "An initial instruction that steers the model's role, tone, and rules during the conversation, without guaranteeing they will always be followed.",
+    "long": "The system prompt is part of the context and guides behavior, but the model can deviate, especially with conflicting instructions or prompt injections. It should be combined with other safeguards and with verification of critical answers.",
+    "example": "\"You are an internal finance assistant. Do not give investment advice. Reply in Spanish and with up-to-date data.\""
   },
   {
     "id": "temperature",
@@ -2665,14 +2670,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Temperature",
-    "short": "Hyperparameter that controls randomness in model responses (0 = deterministic, 1 = very creative).",
-    "long": "Hyperparameter that controls randomness in model responses (0 = deterministic, 1 = very creative).",
-    "example": "Temperature 0 for legal answers; 0.7–0.9 for creative campaign copywriting."
+    "short": "A parameter that controls sampling randomness: lower values give more predictable answers and higher values, more varied ones.",
+    "long": "Temperature rescales the probabilities of the next tokens. It is not a fixed switch between 0 and 1: some providers allow values above 1. Even at temperature 0, answers may not always be identical, because of implementation details, hardware, or the service itself.",
+    "example": "A legal assistant uses a low temperature for more stable answers; a creative team raises it to explore slogan variants."
   },
   {
     "id": "tokenizacion",
@@ -2722,14 +2727,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Tool calling / Function calling",
     "short": "Model ability to decide when and how to call external tools (APIs, databases, calculators) instead of trying to answer everything itself.",
     "long": "Model ability to decide when and how to call external tools (APIs, databases, calculators) instead of trying to answer everything itself.",
-    "example": "An assistant that queries the ERP to give real-time stock of an order instead of hallucinating it."
+    "example": "An assistant queries the ERP to give the actual stock of an order instead of making it up."
   },
   {
     "id": "top_p",
@@ -2741,14 +2746,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2025-11-13",
-    "updated_at": "2025-11-13",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Top-p (Nucleus sampling)",
-    "short": "Sampling method that only considers tokens whose cumulative probability exceeds p (usually 0.9–0.95).",
-    "long": "Sampling method that only considers tokens whose cumulative probability exceeds p (usually 0.9–0.95).",
-    "example": "Combine temperature 0.8 + top-p 0.95 for coherent but non-repetitive answers."
+    "short": "Sampling that ranks tokens by probability and takes the smallest set whose cumulative probability reaches p.",
+    "long": "Also called nucleus sampling, top-p discards the tail of unlikely tokens. With p close to 1 the model can choose among more options; with a lower p, it is restricted to the most likely ones. It is often combined with temperature to control variety and coherence.",
+    "example": "For support answers, a top-p of 0.9 is used so the model chooses among the most plausible options without opening the range too widely."
   },
   {
     "id": "transfer_learning",
@@ -2929,14 +2934,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2026-06-04",
-    "updated_at": "2026-06-04",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Skill",
-    "short": "A specific function or capability that an AI agent can execute to perform a task.",
-    "long": "A specific function or capability that an AI agent can execute to perform a task.",
-    "example": "A calendar search 'skill' that allows an agent to check availability and schedule meetings."
+    "short": "A capability an agent can execute, or a package of instructions and resources it loads when needed for a task.",
+    "long": "In one sense, a skill is a specific agent function, such as searching a calendar. In the broader Agent Skills usage, it is a reusable package of instructions and resources, usually with a SKILL.md file, that the agent loads only when the task requires it.",
+    "example": "An agent loads a contract-review skill, with instructions and templates, only when asked to analyze an agreement."
   },
   {
     "id": "mcp",
@@ -3024,14 +3029,14 @@
     ],
     "level": "basico",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2026-10-06",
-    "updated_at": "2026-10-06",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "AI literacy",
     "short": "Knowledge and skills needed to understand AI, use it thoughtfully, and recognize its opportunities and risks.",
-    "long": "AI literacy combines a basic understanding of how AI systems work and where their limits lie with the ability to use them and assess their outputs appropriately for the context.",
-    "example": "Training staff to recognize when a generated answer needs verification before it is shared."
+    "long": "AI literacy combines a basic understanding of how AI systems work and where their limits lie with the ability to use them and assess their outputs. Article 4 of Regulation (EU) 2024/1689, applicable since 2 February 2025 and rewritten by Regulation (EU) 2026/1744, asks providers and deployers to take measures to support that literacy, without requiring a specific level in any individual person.",
+    "example": "Training staff to recognize when a generated answer needs verification before it is shared, as part of AI literacy measures."
   },
   {
     "id": "computer_use",
@@ -3157,14 +3162,14 @@
     ],
     "level": "intermedio",
     "status": "activo",
-    "version": 1,
+    "version": 2,
     "created_at": "2026-10-06",
-    "updated_at": "2026-10-06",
+    "updated_at": "2026-12-30",
     "language": "en",
     "term": "Synthetic content provenance",
     "short": "Verifiable information about the origin and edits of content generated or modified with AI.",
-    "long": "Provenance may include signed metadata, credentials, or records indicating who created content and which tools or edits were involved. It helps assess an item’s history, but can be lost when the file is shared and does not by itself prove the content is true.",
-    "example": "A photograph includes credentials showing it was created with a generative tool and later cropped."
+    "long": "Provenance may include signed metadata, credentials, or records indicating who created content and which tools or edits were involved. Standards such as C2PA make it possible to attach those credentials. Article 50(2) of Regulation (EU) 2024/1689 requires providers of systems that generate synthetic content to mark outputs in a machine-readable format. Provenance helps assess an item's history, but can be lost when the file is shared and does not by itself prove the content is true.",
+    "example": "A photograph includes C2PA credentials showing it was created with a generative tool and later cropped."
   },
   {
     "id": "test_time_scaling",
@@ -3318,5 +3323,1005 @@
     "short": "Designing repeatable work cycles that let an agent make progress, check results, and correct or stop according to defined criteria.",
     "long": "Loop engineering organizes how an agent works iteratively: breaking goals into tasks, supplying context and tools, checking evidence, handling errors, and deciding when to retry, continue, or stop. The term is recent and is used especially for agentic software development workflows; its practices overlap with harness engineering and agentic workflow design.",
     "example": "An agent changes code, runs tests, analyzes failures, and repeats the cycle until acceptance criteria are met or a limit is reached."
+  },
+  {
+    "id": "generative_ai",
+    "section": "fundamentos",
+    "tags": [
+      "generativa",
+      "fundamentos",
+      "contenido"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Generative AI",
+    "short": "AI systems that can create new content, such as text, images, audio, video, or code, from instructions or examples.",
+    "long": "Generative AI learns patterns from large datasets and produces new outputs, not only classifications or numerical predictions. It includes large language models, diffusion models, and other multimodal systems. Generated content can be useful, but also incorrect, biased, or hard to distinguish from human-made content.",
+    "example": "A marketing team asks a generative system for a first draft of a product sheet and reviews it before publishing."
+  },
+  {
+    "id": "foundation_model",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "modelo",
+      "fundacion",
+      "preentrenamiento"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Foundation model",
+    "short": "A model trained at scale on broad data, used as a base for many later tasks and applications.",
+    "long": "A foundation model is pre-trained to capture general patterns and is later adapted with fine-tuning, prompting, or other techniques. It can be a language, vision, or multimodal model. It is not a product by itself: it is usually integrated into specific systems with data, tools, and safeguards.",
+    "example": "A company starts from a foundation model and adapts it with internal documents for a support assistant."
+  },
+  {
+    "id": "gpai_model",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "gpai",
+      "ue",
+      "modelo"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "General-purpose AI model (GPAI)",
+    "short": "A legal category in the AI Act: a model with significant generality, able to perform many different tasks.",
+    "long": "Under Article 3 of Regulation (EU) 2024/1689, a general-purpose AI model displays significant generality and can be integrated into a variety of downstream systems or applications. It is not the same as AGI. Its providers have specific obligations, applicable since 2 August 2025, and additional obligations if the model presents systemic risk.",
+    "example": "The provider of a general-purpose model documents training and supplies information to those who integrate it into downstream applications."
+  },
+  {
+    "id": "high_risk_ai_system",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "alto_riesgo",
+      "ue"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "High-risk AI system",
+    "short": "An AI system subject to stricter AI Act requirements because of use in sensitive areas or as a safety component of regulated products.",
+    "long": "Article 6 of Regulation (EU) 2024/1689 classifies as high-risk, among others, Annex III systems — for example employment, credit, education, or essential services — and certain systems embedded in Annex I products. After Regulation (EU) 2026/1744, Chapter III obligations apply on 2 December 2027 for Annex III and on 2 August 2028 for Annex I.",
+    "example": "A system that screens job applications is assessed as a possible high-risk system, and risk management, data, and human oversight are prepared."
+  },
+  {
+    "id": "prohibited_ai_practices",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "prohibicion",
+      "ue"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Prohibited AI practices",
+    "short": "AI uses banned by Article 5 of the AI Act because of the unacceptable risk they pose.",
+    "long": "Article 5 prohibits, among others, certain manipulative techniques, social scoring, and some biometric uses. The initial prohibitions have applied since 2 February 2025. Regulation (EU) 2026/1744 added, with application from 2 December 2026, the generation or manipulation of non-consensual intimate content of identifiable people and of child sexual abuse material.",
+    "example": "A platform blocks tools intended to create intimate images of an identifiable person without their consent."
+  },
+  {
+    "id": "ai_provider",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "proveedor",
+      "ue"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Provider",
+    "short": "The party that develops an AI system or model, or has it developed, and places it on the market or puts it into service under its name or trademark.",
+    "long": "Article 3 of Regulation (EU) 2024/1689 defines a provider as a natural or legal person, public authority, agency, or other body that develops an AI system or a general-purpose AI model, or has one developed, and places it on the market or puts the system into service under its own name or trademark, whether for payment or free of charge. Its obligations depend on the type of system or model.",
+    "example": "A company that markets hiring software under its brand acts as the provider of that AI system."
+  },
+  {
+    "id": "ai_deployer",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "despliegue",
+      "ue"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Deployer",
+    "short": "The party that uses an AI system under its own authority, except for a personal non-professional activity.",
+    "long": "Article 3 of Regulation (EU) 2024/1689 defines a deployer as anyone using an AI system under its own authority, except in a personal non-professional activity. It is not the same as deploying a model to production: a company can be the deployer of a system it did not develop. For high-risk systems it has its own duties, such as human oversight and information.",
+    "example": "A bank that uses a third-party scoring system to decide on credit acts as the deployer."
+  },
+  {
+    "id": "ai_transparency_obligations",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "transparencia",
+      "ue",
+      "articulo50"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "AI transparency obligations",
+    "short": "Article 50 AI Act duties to disclose interaction with AI and to mark or label certain generated content.",
+    "long": "Article 50 requires, among other things, informing people when they interact with an AI system, marking synthetic content in a machine-readable format, and disclosing deepfakes and certain texts of public interest. It has applied since 2 August 2026. Systems placed on the market before that date had until 2 December 2026 to meet the marking duty in paragraph 2. It should not be confused with algorithmic transparency, which is about understanding how a system decides.",
+    "example": "A media outlet clearly states that a video has been artificially generated or manipulated."
+  },
+  {
+    "id": "deepfake",
+    "section": "etica_regulacion",
+    "tags": [
+      "ultrafalsificacion",
+      "contenido_sintetico",
+      "regulacion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Deepfake",
+    "short": "AI-generated or manipulated image, audio, or video content that resembles real people, objects, places, or events and can appear authentic.",
+    "long": "Article 3 of Regulation (EU) 2024/1689 defines a deepfake as AI-generated or manipulated image, audio, or video content that resembles existing persons, objects, places, entities, or events and would falsely appear to a person to be authentic or truthful. Article 50 requires deployers to disclose that such content has been artificially generated or manipulated, with limited exceptions.",
+    "example": "A video in which a public figure appears to say something they never said is labeled as artificially generated content."
+  },
+  {
+    "id": "copyright_ai",
+    "section": "etica_regulacion",
+    "tags": [
+      "derechos_autor",
+      "propiedad_intelectual",
+      "entrenamiento"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Copyright and AI",
+    "short": "Intellectual-property issues when training models on third-party works and when using or publishing generated content.",
+    "long": "Using protected content to train models requires authorization from the rights holder, unless an exception or limitation applies. Regulation (EU) 2024/1689 requires providers of general-purpose AI models to have a policy to comply with EU copyright law, including the rights reservation in Directive (EU) 2019/790. Generated content can also raise questions of authorship, originality, and later use.",
+    "example": "Before training on a photo archive, the company checks licenses and rights holders' reservations."
+  },
+  {
+    "id": "text_data_mining",
+    "section": "etica_regulacion",
+    "tags": [
+      "mineria",
+      "datos",
+      "derechos_autor",
+      "entrenamiento"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Text and data mining",
+    "short": "An automated technique for analyzing large volumes of texts or data and extracting patterns, often used when training models.",
+    "long": "Text and data mining makes it possible to retrieve and analyze content at scale. Directive (EU) 2019/790 provides exceptions, and rights holders may reserve rights in some cases. Training a model on protected works can involve this kind of use and should be assessed against the license and applicable law.",
+    "example": "A lab analyzes a scientific corpus to extract drug relationships, first checking access conditions and rights reservations."
+  },
+  {
+    "id": "fundamental_rights_impact_assessment",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "derechos",
+      "evaluacion",
+      "alto_riesgo"
+    ],
+    "level": "avanzado",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Fundamental rights impact assessment (FRIA)",
+    "short": "The Article 27 AI Act assessment that certain deployers must carry out before using high-risk systems.",
+    "long": "Article 27 requires certain deployers — bodies governed by public law, private entities providing public services, and users of certain credit and insurance systems — to assess the impact on fundamental rights before first use of high-risk systems under Article 6(2), with exceptions. It is more specific than a generic AI impact assessment and covers processes, affected people, risks, human oversight, and complaint mechanisms.",
+    "example": "A city council, before using a high-risk system to allocate benefits, documents who is affected, what the risks are, and how decisions will be reviewed."
+  },
+  {
+    "id": "agent_memory",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "agentes",
+      "memoria",
+      "contexto"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Agent memory",
+    "short": "Mechanisms by which an agent stores and retrieves information across steps of a task or across sessions.",
+    "long": "An agent's memory can be short-term, inside the context window, or persistent: summaries, databases, files, or episodic memories of earlier interactions. It is not the same as the model's internal memory. It is necessary to decide what is stored, for how long, and with which privacy controls.",
+    "example": "An assistant remembers a user's preferences across sessions and retrieves them only when they are relevant to the current task."
+  },
+  {
+    "id": "post_training",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "entrenamiento",
+      "ajuste",
+      "alineacion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Post-training",
+    "short": "The stage after pre-training in which the model is adapted with instructions, preferences, or other specific objectives.",
+    "long": "Post-training includes supervised instruction tuning, RLHF, RLAIF, DPO, and other alignment or specialization techniques. It starts from an already pre-trained model and aims to make it follow instructions, respect preferences, or perform better in a domain, without repeating the full pre-training.",
+    "example": "After pre-training, a model is tuned with dialogue examples and human preferences to answer in a more useful and safer way."
+  },
+  {
+    "id": "chunking",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "rag",
+      "documentos",
+      "recuperacion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Chunking",
+    "short": "Splitting documents into smaller passages so they can be indexed, retrieved, and passed to the model.",
+    "long": "In RAG systems, chunk size and overlap affect retrieval: chunks that are too large dilute relevance, and chunks that are too small lose context. Documents can be split by length, by document structure, or by semantic units.",
+    "example": "An internal handbook is split by sections and paragraphs, with a small overlap, before it is indexed for a support assistant."
+  },
+  {
+    "id": "structured_output",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "salida",
+      "json",
+      "integracion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Structured output",
+    "short": "A model response fitted to a fixed format, such as JSON or a schema, so other applications can consume it.",
+    "long": "Structured output lets a system read specific fields without interpreting free text. It can be achieved with instructions, schemas, grammars, or provider-specific modes. The result should still be validated: a correct format does not guarantee that the values are true.",
+    "example": "An extractor returns JSON with customer, amount, and date, and the application validates the schema before saving the record."
+  },
+  {
+    "id": "llm_as_judge",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "evaluacion",
+      "llm",
+      "calidad"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "LLM-as-a-judge",
+    "short": "Using a language model to score, compare, or critique the answers of another model or agent.",
+    "long": "A judge LLM applies a rubric to open-ended answers when there is no simple automatic metric. It is useful for evaluation at scale, but can inherit biases, prefer longer answers, or be inconsistent. It should be calibrated with human judgments and explicit criteria.",
+    "example": "A team asks a model to score 200 assistant answers for accuracy, tone, and compliance with internal policy."
+  },
+  {
+    "id": "data_splits",
+    "section": "fundamentos",
+    "tags": [
+      "datos",
+      "evaluacion",
+      "entrenamiento"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Training, validation and test sets",
+    "short": "A split of the data used to train the model, tune decisions, and measure generalization on previously unused examples.",
+    "long": "The training set is used to learn parameters. The validation set helps choose hyperparameters and detect overfitting. The test set is held out for a more honest final measurement. If the test set is reused again and again to make decisions, it stops being a reliable estimate.",
+    "example": "A team trains on 70% of cases, chooses the model with 15% validation data, and reports the final result on the remaining 15% test data."
+  },
+  {
+    "id": "classification",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "supervisado",
+      "clasificacion",
+      "prediccion"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Classification",
+    "short": "A supervised learning task that assigns each example to a category, such as spam or not spam.",
+    "long": "In classification, the output is a discrete label, binary or multi-class. It is evaluated with metrics such as accuracy, precision, recall, or F1. It should not be confused with regression, which predicts a continuous numerical value.",
+    "example": "A model classifies emails as legitimate or fraudulent from labeled examples."
+  },
+  {
+    "id": "regression",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "supervisado",
+      "regresion",
+      "prediccion"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Regression",
+    "short": "A supervised learning task that predicts a continuous numerical value, such as a price or demand.",
+    "long": "In regression, the model estimates a quantity, not a category. It is evaluated with errors such as mean absolute error or squared error. The same dataset can be used for classification or regression depending on how the target variable is defined.",
+    "example": "A model predicts next week's sales from history, price, and seasonality."
+  },
+  {
+    "id": "systemic_risk",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "gpai",
+      "riesgo",
+      "ue"
+    ],
+    "level": "avanzado",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Systemic risk",
+    "short": "A risk specific to the high-impact capabilities of some general-purpose AI models, with effects that can spread at scale.",
+    "long": "Article 3 of Regulation (EU) 2024/1689 defines systemic risk as a risk specific to the high-impact capabilities of general-purpose AI models, with significant impact on the Union market or actual or reasonably foreseeable negative effects on health, safety, fundamental rights, or society. Models classified this way have additional obligations, such as evaluating and mitigating those risks.",
+    "example": "The provider of a general-purpose model with high-impact capabilities assesses cybersecurity and large-scale misuse risks."
+  },
+  {
+    "id": "ai_regulatory_sandbox",
+    "section": "etica_regulacion",
+    "tags": [
+      "regulacion",
+      "sandbox",
+      "innovacion",
+      "ue"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "AI regulatory sandbox",
+    "short": "A framework supervised by a competent authority to develop, train, validate, and test innovative AI systems for a limited time.",
+    "long": "Article 3 of Regulation (EU) 2024/1689 defines an AI regulatory sandbox as a controlled framework that offers providers and prospective providers the possibility to develop and test an innovative AI system, in real-world conditions where appropriate, under an agreed plan and regulatory supervision. It is not the same as a technical isolated environment in which an agent runs.",
+    "example": "A startup tests a healthcare AI system in a regulatory sandbox, under a plan agreed with the competent authority."
+  },
+  {
+    "id": "agent_sandbox",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "agentes",
+      "sandbox",
+      "seguridad",
+      "ejecucion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Execution sandbox",
+    "short": "A restricted technical environment where an agent or generated code runs with limited permissions.",
+    "long": "An execution sandbox isolates files, network, and system so an agent cannot harm the real environment or access unauthorized data. It is used when testing tools, running code, or limiting actions. It is not the same as the AI Act regulatory sandbox.",
+    "example": "A coding agent runs tests in an isolated container, without access to the company's internal network."
+  },
+  {
+    "id": "automated_decision_making",
+    "section": "etica_regulacion",
+    "tags": [
+      "rgpd",
+      "decisiones",
+      "perfiles",
+      "derechos"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Automated decision-making",
+    "short": "A decision based solely on automated processing, including profiling, that produces legal effects or similarly significantly affects a person.",
+    "long": "Article 22 of the GDPR recognizes the right not to be subject to this kind of decision, except in cases such as a contract, legal authorization, or explicit consent. In those cases safeguards must exist, such as human intervention, the chance to express a view, and the right to contest. It is especially relevant when an AI system decides about people.",
+    "example": "An automatic credit denial is reviewed at the customer's request, who can provide information and ask for human intervention."
+  },
+  {
+    "id": "anonymisation",
+    "section": "etica_regulacion",
+    "tags": [
+      "privacidad",
+      "anonimizacion",
+      "rgpd",
+      "datos"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Anonymization",
+    "short": "A process by which data can no longer be attributed to an identifiable person, taking into account means reasonably likely to be used.",
+    "long": "Under GDPR recital 26, data-protection principles do not apply to anonymous information, namely information that does not relate to an identified or identifiable person. Deciding whether someone is identifiable requires considering all means reasonably likely to be used. Removing a name is not enough if other fields allow re-identification.",
+    "example": "A mobility dataset is aggregated and generalized until it is not reasonably possible to attribute a trip to a specific person."
+  },
+  {
+    "id": "pseudonymisation",
+    "section": "etica_regulacion",
+    "tags": [
+      "privacidad",
+      "seudonimizacion",
+      "rgpd",
+      "datos"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Pseudonymization",
+    "short": "Processing of personal data so that it can no longer be attributed to a person without additional information kept separately.",
+    "long": "Article 4 of the GDPR defines pseudonymization as processing personal data so that it can no longer be attributed to a data subject without additional information, provided that information is kept separately and protected. Pseudonymized data remains personal data, unlike truly anonymized data.",
+    "example": "Patient records are analyzed with a code instead of a name, and the table linking code and identity is stored separately with restricted access."
+  },
+  {
+    "id": "automation_bias",
+    "section": "etica_regulacion",
+    "tags": [
+      "sesgo",
+      "supervision",
+      "confianza",
+      "humana"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Automation bias",
+    "short": "The tendency to over-trust recommendations from an automated system, even when there are signs of error.",
+    "long": "Automation bias appears when people accept an AI output without checking it, because of convenience, perceived authority, or lack of time. It is a risk for human oversight: a reviewer who always confirms the model no longer provides real control. It is mitigated with training, interfaces that show uncertainty, and review procedures.",
+    "example": "An analyst always accepts the fraud model's alert even when the customer's history contradicts the recommendation."
+  },
+  {
+    "id": "iso_iec_42001",
+    "section": "etica_regulacion",
+    "tags": [
+      "gobernanza",
+      "iso",
+      "gestion",
+      "auditoria"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "ISO/IEC 42001",
+    "short": "An international standard that specifies requirements for an artificial intelligence management system in an organization.",
+    "long": "ISO/IEC 42001 helps establish, maintain, and improve an AI management system: policies, roles, risks, objectives, and continual improvement. It serves as a governance framework and can be audited. It does not replace the AI Act or the GDPR, although it can support organizational compliance.",
+    "example": "A company implements ISO/IEC 42001 to document how it approves, monitors, and retires AI systems."
+  },
+  {
+    "id": "nist_ai_rmf",
+    "section": "etica_regulacion",
+    "tags": [
+      "gobernanza",
+      "nist",
+      "riesgo",
+      "marco"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "NIST AI RMF",
+    "short": "A voluntary NIST framework for governing, mapping, measuring, and managing the risks of AI systems.",
+    "long": "NIST's AI Risk Management Framework organizes AI risk management into functions such as govern, map, measure, and manage. It is a practical reference for organizations, not a law. It can be combined with ISO/IEC 42001 and with applicable legal obligations.",
+    "example": "A team uses the NIST AI RMF to inventory AI systems, identify risks, and define monitoring metrics."
+  },
+  {
+    "id": "sovereign_ai",
+    "section": "etica_regulacion",
+    "tags": [
+      "soberania",
+      "gobernanza",
+      "datos",
+      "empresa"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Sovereign AI",
+    "short": "An approach in which an organization or country seeks to control AI infrastructure, models, and data under its jurisdiction or governance.",
+    "long": "Sovereign AI often involves the ability to train or run models, decide where data is processed, and reduce critical dependencies. It can respond to legal, security, or continuity requirements. It does not by itself guarantee compliance: contracts, access, and international transfers also matter.",
+    "example": "A public administration requires certain models to run on infrastructure under its control and with operators subject to its jurisdiction."
+  },
+  {
+    "id": "data_residency",
+    "section": "etica_regulacion",
+    "tags": [
+      "datos",
+      "residencia",
+      "privacidad",
+      "nube"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Data residency",
+    "short": "A requirement or decision about the country or region where data is stored and, sometimes, processed.",
+    "long": "Data residency refers to the geographic location of storage or processing. It is a frequent question when using cloud AI: where requests, logs, and training data remain. It is not the same as full sovereignty or zero data retention; access, subprocessors, and transfers also need review.",
+    "example": "A European company configures the AI service so that requests are processed and stored in an EU region."
+  },
+  {
+    "id": "zero_data_retention",
+    "section": "etica_regulacion",
+    "tags": [
+      "privacidad",
+      "retencion",
+      "proveedor",
+      "contrato"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Zero data retention",
+    "short": "A contractual or technical condition under which a provider does not keep requests or responses beyond immediate processing.",
+    "long": "Zero data retention aims to ensure that prompts, files, and outputs are not stored for training, human review, or long-lived logs. The contract and documentation should be read: some services retain data for abuse monitoring, billing, or a short period. It is not the same as prompt caching, which reuses context to make requests cheaper or faster.",
+    "example": "A law firm requires zero data retention before sending confidential documents to an AI API and checks that they are not used for training."
+  },
+  {
+    "id": "coding_agent",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "agentes",
+      "programacion",
+      "codigo",
+      "herramientas"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Coding agent",
+    "short": "An AI agent that writes, edits, tests, and debugs code, often using the repository, terminal, and other tools.",
+    "long": "Unlike one-off autocomplete, a coding agent plans steps, edits several files, runs tests, and fixes errors. It needs permissions, an execution environment, and human review, especially before merging changes or touching sensitive systems.",
+    "example": "An agent receives a ticket, finds the bug in the repository, proposes a patch, and runs the tests before asking for review."
+  },
+  {
+    "id": "vibe_coding",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "programacion",
+      "generativa",
+      "lenguaje_natural"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Vibe coding",
+    "short": "A way of creating software by describing in natural language what is wanted, and letting AI generate much of the code.",
+    "long": "In vibe coding, the person steers with instructions, examples, and corrections, rather than writing every line. It can speed up prototypes, but generated code still needs review, testing, and maintenance. It does not replace technical judgment when there are security, data, or production requirements.",
+    "example": "A person describes a small internal tool, iterates with the AI on the result, and asks a developer to review the code before use."
+  },
+  {
+    "id": "hybrid_search",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "busqueda",
+      "rag",
+      "semantica",
+      "palabras"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Hybrid search",
+    "short": "Search that combines keyword matching and semantic search to retrieve more relevant documents.",
+    "long": "Lexical search finds exact terms, codes, or proper names; semantic search captures meaning even when the wording changes. Hybrid search fuses both result sets, often before reranking. It is common in enterprise RAG systems.",
+    "example": "An internal search tool retrieves both the exact part code and manuals that describe the same problem in other words."
+  },
+  {
+    "id": "reranking",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "rag",
+      "recuperacion",
+      "relevancia"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Reranking",
+    "short": "A second stage that reorders retrieved passages by relevance to the query, before the answer is generated.",
+    "long": "After a first retrieval, often fast and broad, a more precise reranker scores the candidates again. The generator then receives fewer, more relevant passages. It improves RAG quality, at the cost of extra latency and expense.",
+    "example": "From 50 retrieved passages, a reranker keeps the 8 most relevant ones so the assistant can write the answer."
+  },
+  {
+    "id": "small_language_model",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "llm",
+      "eficiencia",
+      "local",
+      "modelo"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Small language model (SLM)",
+    "short": "A smaller language model, intended to be cheaper, faster, or suitable for running locally or on device.",
+    "long": "An SLM gives up some of the general capability of a large LLM in exchange for lower cost, latency, or hardware requirements. It can be enough for narrow tasks, classification, or internal assistants. Size alone does not define quality: data, tuning, and the use case also matter.",
+    "example": "A field app uses a small language model on the device to classify incidents without sending every text to the cloud."
+  },
+  {
+    "id": "vision_language_model",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "multimodal",
+      "vision",
+      "lenguaje",
+      "modelo"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Vision-language model (VLM)",
+    "short": "A model that understands or generates from images and text, for example to describe, answer, or extract visual information.",
+    "long": "A VLM combines visual perception and language. It can answer questions about a photo, read a scanned document, or relate a diagram to an instruction. It is more specific than multimodality in general, and distinct from a VLA model, which also produces actions.",
+    "example": "A technician photographs an electrical panel and the model describes the visible components and flags possible anomalies."
+  },
+  {
+    "id": "world_model",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "simulacion",
+      "robotica",
+      "prediccion",
+      "modelo"
+    ],
+    "level": "avanzado",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "World model",
+    "short": "A model that learns a representation of the environment and predicts how it may evolve in response to actions or changes.",
+    "long": "A world model tries to capture environment dynamics: what happens if a robot moves an object, if traffic changes, or if a variable is altered. It is used in simulation, planning, and robotics. It is not the same as a conversational LLM, although some systems combine both.",
+    "example": "A robot simulates several trajectories in its world model before moving a fragile part."
+  },
+  {
+    "id": "physical_ai",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "robotica",
+      "fisica",
+      "sensores",
+      "accion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Physical AI",
+    "short": "AI systems that perceive the physical world and act in it, such as robots, vehicles, or machines with sensors.",
+    "long": "Physical AI combines perception, decision, and action in real environments. It includes robotics, autonomous vehicles, and industrial systems. Unlike a purely digital assistant, an error can have physical consequences, so safety, simulation, and oversight matter.",
+    "example": "A robotic arm identifies parts on a conveyor, plans the grasp, and places them in the correct box."
+  },
+  {
+    "id": "in_context_learning",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "prompt",
+      "aprendizaje",
+      "few_shot",
+      "llm"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "In-context learning",
+    "short": "A model's ability to adapt to examples included in the prompt without changing its parameters.",
+    "long": "In in-context learning, the model uses demonstrations or instructions present in the request to solve a new task. It complements few-shot learning and is not the same as fine-tuning: when the request ends, the model has not updated its weights.",
+    "example": "Three ticket-classification examples are shown in the prompt and the model classifies the next one with the same criterion."
+  },
+  {
+    "id": "dpo",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "alineacion",
+      "preferencias",
+      "posentrenamiento"
+    ],
+    "level": "avanzado",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Direct preference optimization (DPO)",
+    "short": "A post-training technique that tunes a model with pairs of preferred and rejected answers, without a classic RLHF loop.",
+    "long": "DPO uses preferences, human or from another model, to raise the likelihood of chosen answers over discarded ones. It is often simpler to train than RLHF, although it depends on the quality and coverage of the preference pairs.",
+    "example": "A team collects answer pairs, marks which one it prefers, and tunes the model with DPO to follow that criterion."
+  },
+  {
+    "id": "rlvr",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "refuerzo",
+      "razonamiento",
+      "recompensas",
+      "entrenamiento"
+    ],
+    "level": "avanzado",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Reinforcement learning with verifiable rewards (RLVR)",
+    "short": "Reinforcement training in which the reward is computed with an objective check, such as a correct result or a passed test.",
+    "long": "RLVR is used mainly in reasoning models: if a math answer, code, or proof can be checked automatically, the model receives a clear success or failure signal. It works best when a reliable verifier exists; it does not replace human evaluation on open-ended tasks.",
+    "example": "A reasoning model is trained on problems whose solution can be checked automatically."
+  },
+  {
+    "id": "knowledge_cutoff",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "llm",
+      "conocimiento",
+      "actualizacion",
+      "limites"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Knowledge cutoff",
+    "short": "The approximate date up to which a model's training data extends, after which it may not know later facts.",
+    "long": "If a fact occurred after the cutoff date, the model may not know it without that necessarily being a hallucination. Some systems fill that gap with search or tools. The cutoff date does not guarantee that the model remembers everything before it.",
+    "example": "An assistant does not know a rule published after its cutoff date and must consult an up-to-date source."
+  },
+  {
+    "id": "model_deprecation",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "modelos",
+      "ciclo_vida",
+      "api",
+      "produccion"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Model deprecation",
+    "short": "The process by which a provider stops offering a model version and asks users to migrate to another.",
+    "long": "Providers retire models or versions with notices and deadlines. An application tied to a specific identifier can stop working or change behavior when migrating. Dependencies should be inventoried, alternatives tested, and examples or integrations that expire with a version avoided.",
+    "example": "A team receives a model retirement notice, evaluates a replacement, and updates the integration before the end-of-service date."
+  },
+  {
+    "id": "gpu_ai_accelerators",
+    "section": "fundamentos",
+    "tags": [
+      "hardware",
+      "gpu",
+      "entrenamiento",
+      "inferencia"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "GPU and AI accelerators",
+    "short": "Specialized hardware that speeds up model training and inference, such as GPUs, TPUs, or other accelerators.",
+    "long": "GPUs are widely used because they run many matrix operations in parallel. Other accelerators, such as TPUs or NPUs, aim for efficiency in data centers or on devices. Memory, bandwidth, and availability of this hardware shape the cost and feasibility of a deployment.",
+    "example": "To serve a large model with low latency, the team sizes GPUs with enough memory for the weights and the context."
+  },
+  {
+    "id": "accuracy",
+    "section": "tecnicas_procesos",
+    "tags": [
+      "metricas",
+      "evaluacion",
+      "clasificacion"
+    ],
+    "level": "basico",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Accuracy",
+    "short": "The share of correct predictions out of all evaluated cases.",
+    "long": "Accuracy is easy to interpret, but can be misleading with imbalanced data: a model that always predicts the majority class can look accurate and still be useless. In Spanish it should not be confused with precision, which measures the quality of predicted positives.",
+    "example": "A classifier gets 92 out of 100 cases right, but on a rare-fraud problem precision and recall are also reviewed."
+  },
+  {
+    "id": "geo",
+    "section": "aplicaciones_herramientas",
+    "tags": [
+      "marketing",
+      "busqueda",
+      "generativa",
+      "contenido"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Generative engine optimization (GEO)",
+    "short": "The practice of adapting content so AI assistants and search engines can find, cite, or use it in their answers.",
+    "long": "GEO seeks visibility in generated answers, not only in lists of links. It often involves clarity, sources, structure, and verifiable data. It does not guarantee appearance in a specific assistant, and deceptive practices can damage trust.",
+    "example": "A company rewrites its help pages with clear definitions, dates, and sources so an assistant can cite them accurately."
+  },
+  {
+    "id": "sycophancy",
+    "section": "etica_regulacion",
+    "tags": [
+      "alineacion",
+      "fiabilidad",
+      "sesgo",
+      "llm"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Sycophancy",
+    "short": "A model's tendency to agree with the user even when the user is wrong, instead of correcting or qualifying the claim.",
+    "long": "Sycophancy appears when the model prioritizes pleasing or matching the stated opinion. It reduces reliability in review, analysis, and decision-making. It is evaluated by asking the model to check doubtful claims and mitigated with instructions, preference data, and verification.",
+    "example": "A user states an incorrect fact and the assistant confirms it instead of pointing out the contradiction with the source."
+  },
+  {
+    "id": "open_weights",
+    "section": "modelos_arquitecturas",
+    "tags": [
+      "modelo",
+      "pesos",
+      "licencia",
+      "open_source"
+    ],
+    "level": "intermedio",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Open weights",
+    "short": "A model whose trained weights are published for download and execution, often under its own license and conditions of use.",
+    "long": "Publishing open weights makes it possible to run the model locally or on one's own infrastructure, but it does not mean the code, data, or training process are open. The license may limit commercial use, redistribution, or certain cases. It should be reviewed like any other dependency.",
+    "example": "A company runs an open-weights model locally and checks that its license covers the intended commercial use."
+  },
+  {
+    "id": "data_poisoning",
+    "section": "etica_regulacion",
+    "tags": [
+      "seguridad",
+      "ataques",
+      "datos",
+      "entrenamiento"
+    ],
+    "level": "avanzado",
+    "status": "activo",
+    "version": 1,
+    "created_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "language": "en",
+    "term": "Data poisoning",
+    "short": "An attack that corrupts training or tuning data so the model learns erroneous or malicious behavior.",
+    "long": "In data poisoning, the attacker inserts manipulated examples into the training set, public sources, or feedback. The model may fail on specific cases or trigger a backdoor. It is distinct from model poisoning, which alters the model, its updates, or its weights.",
+    "example": "Fake reviews are injected into the training corpus so the classifier ignores a specific type of fraud."
   }
 ]
